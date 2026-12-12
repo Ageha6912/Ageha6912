@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Ageha — AI-Native Builder & Full-Stack Developer" src="./assets/banner-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/banner-light.svg" />
+  <img alt="Ageha — AI-Native Builder & Full-Stack Developer" src="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -130,9 +130,9 @@
 <br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake/snake-light.svg" />
-  <img alt="Contribution Snake" src="./assets/snake/snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/snake/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/snake/snake-light.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/snake/snake-dark.svg" width="100%" />
 </picture>
 
 </div>
@@ -145,9 +145,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pet/pet.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pet/pet-light.svg" />
-    <img alt="Ageha's GitHub Pixel Cat" src="./assets/pet/pet.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/pet/pet.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/pet/pet-light.svg" />
+    <img alt="Ageha's GitHub Pixel Cat" src="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/pet/pet.svg" width="100%" />
   </picture>
 </div>
 
@@ -158,12 +158,12 @@
 <table>
   <tr>
     <td width="66%" align="center" valign="middle">
-      <img src="./assets/candles/chart-daily.svg" width="100%" alt="180-day Commit Candlestick Chart" />
+      <img src="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/candles/chart-daily.svg" width="100%" alt="180-day Commit Candlestick Chart" />
       <br />
       <sub><b>Commit Price Action (180D Rolling)</b> — 把每一次提交画成 K 线</sub>
     </td>
     <td width="34%" align="center" valign="middle">
-      <img src="./assets/bonsai/bonsai.gif" width="240" alt="Ageha's Procedural Pixel Bonsai" />
+      <img src="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/bonsai/bonsai.gif" width="240" alt="Ageha's Procedural Pixel Bonsai" />
       <br />
       <sub><b>Git Bonsai</b> — 随代码历史与四季生长的像素盆栽</sub>
     </td>
@@ -174,6 +174,6 @@
   <summary>📈 展开查看 52 周年度提交 K 线图 (52-Week Candles)</summary>
   <br />
   <div align="center">
-    <img src="./assets/candles/chart-year.svg" width="100%" alt="52-week Commit Candlestick Chart" />
+    <img src="https://raw.githubusercontent.com/Ageha6912/Ageha6912/main/assets/candles/chart-year.svg" width="100%" alt="52-week Commit Candlestick Chart" />
   </div>
 </details>
