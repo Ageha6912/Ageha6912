@@ -1,0 +1,91 @@
+name: Update Profile Widgets & Blog
+
+on:
+  schedule:
+    # 每天 00:15 和 12:15 (UTC+8，对应 UTC 16:15 与 04:15) 自动更新
+    - cron: "15 4,16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Ensure asset directories exist
+        run: mkdir -p assets/pet assets/bonsai assets/snake assets/candles
+
+      # 1. YourTomo 像素猫（内置提交，先执行并推送，避免与后续步骤冲突）
+      - name: Update YourTomo pixel cat
+        uses: knowprasad/YourTomo@v1.3.0
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ github.token }}
+          timezone-offset-minutes: "480"
+          display-name: "Ageha"
+          accent-color: "#38BDF8"
+          contact-line: "os.ageha.cn · note.ageha.cn"
+          output-dir: "assets/pet"
+
+      # 2. Git Bonsai 像素盆栽（随提交历史与季节生长）
+      - name: Grow Git Bonsai
+        uses: egorthinks/git-bonsai@v1
+        with:
+          github-token: ${{ github.token }}
+          user: ${{ github.repository_owner }}
+          output-dir: "assets/bonsai"
+          commit: "false"
+          season: "auto"
+
+      # 3. Snake and Commits 贡献图贪吃蛇（暗色用霓虹蓝，亮色用经典绿）
+      - name: Generate Contribution Snake (Dark)
+        uses: dahan8473/snake-and-commits@v1
+        with:
+          github_user: ${{ github.repository_owner }}
+          output: assets/snake/snake-dark.svg
+          theme: blue
+          counter: "true"
+
+      - name: Generate Contribution Snake (Light)
+        uses: dahan8473/snake-and-commits@v1
+        with:
+          github_user: ${{ github.repository_owner }}
+          output: assets/snake/snake-light.svg
+          theme: green
+          counter: "true"
+
+      # 4. Python 环境：生成提交 K 线图 + 同步博客最新文章
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Commit Candlestick Charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p assets/candles
+          MODE=daily OUT=assets/candles/chart-daily.svg python scripts/generate_candles.py
+          MODE=year  OUT=assets/candles/chart-year.svg  python scripts/generate_candles.py
+
+      - name: Sync latest posts from note.ageha.cn
+        run: python scripts/update_blog.py
+
+      # 5. 统一提交并推送更新后的动态资产与博客列表
+      - name: Commit & Push updated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/bonsai assets/snake assets/candles
+          git diff --cached --quiet || (git commit -m "chore: update profile widgets & blog [skip ci]" && git push)

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Ageha — AI-Native Builder & Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1628"/>
+      <stop offset="100%" stop-color="#09111F"/>
+    </linearGradient>
+    <radialGradient id="glow-a" cx="20%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b" cx="84%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="899" height="209" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="900" height="210" fill="url(#bg-dark)"/>
+    <rect width="900" height="210" fill="url(#grid-dark)"/>
+    <rect width="900" height="210" fill="url(#glow-a)"/>
+    <rect width="900" height="210" fill="url(#glow-b)"/>
+
+    <!-- Subtle liquid wave lines -->
+    <path d="M-20,165 C150,120 310,195 490,150 C660,108 770,175 920,135" fill="none" stroke="url(#wave-1)" stroke-width="1.6"/>
+    <path d="M-20,182 C180,148 340,208 520,166 C690,128 790,185 920,152" fill="none" stroke="url(#wave-1)" stroke-width="1" opacity="0.65"/>
+
+    <!-- Top status pills -->
+    <g transform="translate(44, 34)">
+      <rect x="0" y="0" width="136" height="24" rx="12" fill="#0F1D35" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.5" fill="#34D399"/>
+      <text x="25" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1" letter-spacing="0.4">AGEHA.CN LABS</text>
+    </g>
+
+    <!-- Right ecosystem pills -->
+    <g transform="translate(598, 34)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">
+      <rect x="0" y="0" width="44" height="24" rx="8" fill="#0F1D35" stroke="#1E293B"/>
+      <text x="22" y="16" text-anchor="middle" fill="#7DD3FC">os.</text>
+      <rect x="52" y="0" width="52" height="24" rx="8" fill="#0F1D35" stroke="#1E293B"/>
+      <text x="78" y="16" text-anchor="middle" fill="#93C5FD">chat.</text>
+      <rect x="112" y="0" width="58" height="24" rx="8" fill="#0F1D35" stroke="#1E293B"/>
+      <text x="141" y="16" text-anchor="middle" fill="#A5B4FC">token.</text>
+      <rect x="178" y="0" width="80" height="24" rx="8" fill="#0F1D35" stroke="#1E293B"/>
+      <text x="218" y="16" text-anchor="middle" fill="#67E8F9">ageha.cn</text>
+    </g>
+
+    <!-- Main title -->
+    <text x="44" y="118" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" fill="url(#title-grad)" letter-spacing="-1">Ageha</text>
+    <text x="218" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#64748B">/ @Ageha6912</text>
+
+    <!-- Subtitle -->
+    <text x="46" y="152" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#CBD5E1" letter-spacing="0.2">
+      AI-Native Web Builder · Full-Stack &amp; Android · CS2 &amp; 3D Craft
+    </text>
+
+    <!-- Accent geometric ring on right -->
+    <g transform="translate(790, 128)" opacity="0.85">
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="30" fill="none" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="6 5"/>
+      <circle cx="0" cy="0" r="14" fill="#38BDF8" fill-opacity="0.16" stroke="#7DD3FC" stroke-opacity="0.6" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="3.5" fill="#38BDF8"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="209" rx="16" fill="none" stroke="#1E293B" stroke-width="1"/>
+</svg>
